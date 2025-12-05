@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abegail Galacha | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+     
+    <!-- ICONS-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">AbegailGalacha</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="d-flex align-items-center text-center hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Hi, I'm <span class="highlight">Abegail Galacha</span></h1>
+            <p class="lead">Aspiring Web Developer</p>
+            <div class="mt-3">
+                <a href="#projects" class="btn btn-primary btn-lg me-2">View My Work</a>
+                <a href="resume.pdf" target="_blank" class="btn btn-outline-light btn-lg me-2">View Resume</a>
+                <a href="#education" class="btn btn-outline-light btn-lg">View Education</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">About Me</h2>
+                <div class="row align-items-center">
+                    <div class="col-md-4 text-center">
+                        <img src="profile.jpg" class="rounded-circle img-fluid profile-img" alt="Profile Photo">
+                    </div>
+                    <article class="col-md-8">
+                        <p class="fs-5">
+                            Hello! I’m <strong>Abegail Galacha</strong>, a passionate IT student with a strong interest in web development.
+                            I enjoy building responsive, user-friendly websites using modern tools like HTML, CSS, and Bootstrap.
+                            This portfolio showcases some of my academic and personal projects.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+                    <!-- SKILLS SECTION -->
+        <section id="skills" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Skills</h2>
+            <div class="row text-center">
+
+                <div class="col-md-3 mb-4">
+                    <div class="skill-card">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <i class="fab fa-html5 fa-2x me-2"></i>
+                            HTML5
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <div class="skill-card">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <i class="fab fa-css3-alt fa-2x me-2"></i>
+                            CSS3
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <div class="skill-card">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <i class="fab fa-js-square fa-2x me-2"></i>
+                            JavaScript
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <div class="skill-card">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <i class="fab fa-python fa-2x me-2"></i>
+                            Python
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Projects</h2>
+                <div class="row">
+                    <article class="col-md-4 mb-4">
+                        <div class="card project-card">
+                            <img src="project1.jpg" class="card-img-top" alt="Project 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Simple Portfolio</h5>
+                                <p class="card-text">A clean HTML portfolio page showcasing personal info, navigation links, and a profile photo.</p>
+                                <a href="https://github.com/AbegailG04/html-portfolio" target="_blank" class="btn btn-primary">View Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-4 mb-4">
+                        <div class="card project-card">
+                            <img src="project2.jpg" class="card-img-top" alt="Project 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Portfolio</h5>
+                                <p class="card-text">A responsive personal portfolio website built with HTML & CSS. Focused on clean design and accessibility.</p>
+                                <a href="https://github.com/AbegailG04/portfolios.git" target="_blank" class="btn btn-primary">View Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-4 mb-4">
+                        <div class="card project-card">
+                            <img src="project3.jpg" class="card-img-top" alt="Project 3">
+                            <div class="card-body">
+                                <h5 class="card-title">DataHub Manager</h5>
+                                <p class="card-text">A simple interface for managing users, students, movies, and products using HTML, CSS, and JavaScript.</p>
+                                <a href="https://github.com/AbegailG04/edp-final-project.git" target="_blank" class="btn btn-primary">View Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Education</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-4 education-card">
+                        <h5>BS Information Technology</h5>
+                        <p>Universidad de Dagupan</p>
+                        <span>2022 - present</span>
+                    </div>
+                    <div class="col-md-4 education-card">
+                        <h5>High School Diploma</h5>
+                        <p>Bonuan Boquig National High School</p>
+                        <span>2016 - 2022</span>
+                    </div>
+                    <div class="col-md-4 education-card">
+                        <h5>Elementary</h5>
+                        <p>Bonuan Boquig Elementary School</p>
+                        <span>2016 - 2022</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Contact Me</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-4 contact-card text-center mb-4">
+                        <strong>Email</strong>
+                        <p><a href="mailto:your.email@example.com">galachaam.967.stud@cdd.edu.ph</a></p>
+                    </div>
+                    <div class="col-md-4 contact-card text-center mb-4">
+                        <strong>Phone</strong>
+                        <p><a href="tel:+639123456789">+63 912 345 6789</a></p>
+                    </div>
+                    <div class="col-md-4 contact-card text-center mb-4">
+                        <strong>Facebook</strong>
+                        <p><a href="https://www.facebook.com/hannah.gabriellescott.5/" target="_blank">facebook.com/hannah.gabriellescott.5</a></p>
+                    </div>
+                    <div class="col-md-4 contact-card text-center mb-4">
+                        <strong>GitHub</strong>
+                        <p><a href="https://github.com/AbegailG04" target="_blank">github.com/AbegailG04</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Abegail Galacha • All Rights Reserved
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
